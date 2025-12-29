@@ -1,0 +1,33 @@
+general {
+    colors = true
+    interval = 5
+}
+
+order += "wireless wlan0"
+order += "battery all"
+order += "cpu_usage"
+order += "memory"
+order += "tztime local"
+
+wireless wlan0 {
+    format_up = "IP: %ip"
+    format_down = "No WiFi"
+}
+
+battery all {
+    format = "%status %percentage"
+    status_chr = "⚡"
+    status_bat = "🔋"
+    status_full = "🔌"
+    low_threshold = 20
+    threshold_type = percentage
+
+    color_good = "#00ff00"
+    color_degraded = "#ffff00"
+    color_bad = "#ff0000"
+}
+
+cpu_usage { format = "CPU %usage" }
+memory    { format = "RAM %used" }
+tztime local { format = "%Y-%m-%d %H:%M" }
+

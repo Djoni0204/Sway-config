@@ -1,0 +1,8 @@
+show=drun
+prompt=Search
+width=35%
+lines=8
+location=top_right
+allow_images=true
+image_size=24
+
